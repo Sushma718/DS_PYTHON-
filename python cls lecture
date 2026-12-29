@@ -1,0 +1,787 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "05483080-aed0-4adf-afdb-1050aafbd6c3",
+   "metadata": {},
+   "source": [
+    "# Python for DA & DS"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "34e1b02c-17ff-4320-82e3-382f95e74686",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Def : Python is a high level open source OOP language.\n",
+    "# Python is both compiler and interpreter.\n",
+    "# Python is a platform independent language.\n",
+    "# Compiler vs Interpreter\n",
+    "  # Compiler : Execute complete code togeather\n",
+    "  # Interpreter : Execute the code line by line\n",
+    "\n",
+    "# History : Python is design by Gudio Van Rossum in 1991.\n",
+    "\n",
+    "# Different  pythons are develop in different languages\n",
+    " # cpython : develop in c.\n",
+    " # jpython : develop in java.\n",
+    " # pypy : develop in python.\n",
+    "\n",
+    "# C is the fastest of C,C++,Java,Pyhton.\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "9d8ab026-78fc-44e6-89cc-dc67db9fe23f",
+   "metadata": {},
+   "source": [
+    "# First program "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "35a7577e-b80d-45ef-ad29-c76cfdb7ac3e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "hello world\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"hello world\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6c127b4d-c720-4340-89f0-5766d1be0455",
+   "metadata": {},
+   "source": [
+    "# Defining variables in python "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "9fdf858f-eca9-4724-be70-be8b6d3790d6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "<class 'int'>\n",
+      "<class 'float'>\n",
+      "<class 'str'>\n",
+      "<class 'bool'>\n",
+      "<class 'NoneType'>\n"
+     ]
+    }
+   ],
+   "source": [
+    "# In python we don't need to mention the data types with variables\n",
+    "# Actually, python automatically detect the datatypes based upon it's value \n",
+    "\n",
+    "a = 10 # interger variable\n",
+    "b = 20.5 # float\n",
+    "c = \"hello\"\n",
+    "d = True \n",
+    "e = None # just like keeping the empty space\n",
+    "\n",
+    "# type() function is used to find the datatype \n",
+    "print(type(a))\n",
+    "print(type(b))\n",
+    "print(type(c))\n",
+    "print(type(d))\n",
+    "print(type(e))"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a0563232-6bb9-4ebb-bdf9-dcc00aa040c7",
+   "metadata": {},
+   "source": [
+    "# Rules to define the variable"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "92d622c2-d024-41f7-b5a2-deb911a566b1",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "SyntaxError",
+     "evalue": "invalid syntax. Maybe you meant '==' or ':=' instead of '='? (2799916475.py, line 1)",
+     "output_type": "error",
+     "traceback": [
+      "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[7]\u001b[39m\u001b[32m, line 1\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31m@var = 499\u001b[39m\n     ^\n\u001b[31mSyntaxError\u001b[39m\u001b[31m:\u001b[39m invalid syntax. Maybe you meant '==' or ':=' instead of '='?\n"
+     ]
+    }
+   ],
+   "source": [
+    "@var = 499\n",
+    "v,ar = 499\n",
+    "v.ar = 499\n",
+    "var = 499"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "fd66458f-a63e-4012-b51b-98253f9d471c",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Rule-1 : variable don't start with integer,float,speacial symbols\n",
+    "# Rule-2 : we cannot use dot(.) or any special symbols(@,#,&,%) anywhere in variable name\n",
+    "# Rule-3 : Interger  can  be used anywhere except the begining \n",
+    "# Underscore can be used anywhere in the variable"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "07434a9a-41a9-46bc-a222-9096402c13fe",
+   "metadata": {},
+   "source": [
+    "# delete the variable "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "id": "06cfd290-bfa9-4980-8add-80407e83f913",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "NameError",
+     "evalue": "name '_var454' is not defined",
+     "output_type": "error",
+     "traceback": [
+      "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+      "\u001b[31mNameError\u001b[39m                                 Traceback (most recent call last)",
+      "\u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[14]\u001b[39m\u001b[32m, line 1\u001b[39m\n\u001b[32m----> \u001b[39m\u001b[32m1\u001b[39m print(_var454)\n",
+      "\u001b[31mNameError\u001b[39m: name '_var454' is not defined"
+     ]
+    }
+   ],
+   "source": [
+    "print(_var454)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "2cb3db50-011d-4adb-8014-f9cbd282b640",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# \n",
+    "del _var454"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ca3f1dfb-5e36-44a1-9dcb-7d46683bd380",
+   "metadata": {},
+   "source": [
+    "# 23/12/2026\n",
+    "# Python Indentation"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "935d9ab0-2682-4812-b143-abe24ad46938",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Indentation is helping to define the scope of blocks.\n",
+    "# in python unnessesary spaces are not allowed"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "9dba273e-39a5-433e-8e69-64dd8097134b",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "IndentationError",
+     "evalue": "unexpected indent (1777435189.py, line 2)",
+     "output_type": "error",
+     "traceback": [
+      "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[2]\u001b[39m\u001b[32m, line 2\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31mb = 20\u001b[39m\n    ^\n\u001b[31mIndentationError\u001b[39m\u001b[31m:\u001b[39m unexpected indent\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 10 \n",
+    "  b = 20\n",
+    "print(a,b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "0eb40f97-9adf-484e-8e04-a085ed9fd8bf",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello\n",
+      "world\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 20\n",
+    "if a > 10:\n",
+    "    print(\"Hello\")\n",
+    "    print(\"world\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b8c19f68-e1f2-4dc7-a8b1-1306ec93dba1",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Q: How many spaces we can give for indentation.\n",
+    "# Ans: TAB,4 spaces, 3 spaces, 1 or more spaces\n",
+    "\n",
+    "# All the indentations must be at same level in a block.\n",
+    "\n",
+    "# TAB & 4 spaces are both different things in python compiler(so that the jupyter platform  gives the tab space to 4 spaces to the python compiler then it will interprets the code then it will show the correct result)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "729a96f8-7023-48dc-9fea-bada499a90fc",
+   "metadata": {},
+   "source": [
+    "# Python Comments"
+   ]
+  },
+  {
+   "cell_type": "raw",
+   "id": "4b0dcc11-e651-449d-a265-f101f3ab33a3",
+   "metadata": {},
+   "source": [
+    "Single line comments: \n",
+    "multiple comments:\n",
+    "...\n",
+    "this is \n",
+    "multiline \n",
+    "single quote comment\n",
+    "\n",
+    "'''\n",
+    "\"\"\"\n",
+    "this is \n",
+    "multiline \n",
+    "Double  triple quote comment\"\"\""
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "886b3f3e-d571-4006-82b5-f8da35dc52f4",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Hello\n"
+     ]
+    },
+    {
+     "data": {
+      "text/plain": [
+       "'\\nthis is \\nmultiline \\nsingle quote comment'"
+      ]
+     },
+     "execution_count": 15,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "print(\"Hello\")\n",
+    "'''\n",
+    "this is \n",
+    "multiline \n",
+    "single quote comment'''\n",
+    "\"\"\"\n",
+    "this is \n",
+    "multiline \n",
+    "Double  triple quote comment\"\"\"\"\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "id": "f8790288-372c-4b35-a649-cbb2ac888b3a",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# We can you use triple single quote or triple bouble quote for multiline comment in python.\n",
+    "\n",
+    "# In python theire is no triple quote comments concept.\n",
+    "# upside we define the strings without storing them in a variable\n",
+    "# Pythobn ingnore the strings which are not stored in a variable\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "abda3847-dce8-403c-8ddb-a9f588470363",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "30 30\n"
+     ]
+    }
+   ],
+   "source": [
+    "# Q :  Find 3 different ways to swap two numbers without using extra or (temp) variable ?\n",
+    "a = 20 \n",
+    "b = 30\n",
+    "temp= a = b\n",
+    "b = a\n",
+    "print(temp,b)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "823f2b0e-0a4a-4f0d-a320-f4d458b926ab",
+   "metadata": {},
+   "source": [
+    "# Bitwise not(~) Opetator "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "2693bb8a-6766-45f3-8c21-299d12339cb0",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "-11\n"
+     ]
+    }
+   ],
+   "source": [
+    "# tild symbol\n",
+    "# if we applying the bitwise  not operator on positive integers X then we will get -(X+1)\n",
+    "x = 10 \n",
+    "print(~x)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "44ea0476-fc21-405d-a7aa-ff4bcdd066e6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "-89\n"
+     ]
+    }
+   ],
+   "source": [
+    "X = 88\n",
+    "print(~X)\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "e1adf798-1554-4483-8cf3-fe42a0c0810e",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# if we applying the bitwise not on negative integers -X then we will get -(-X+1) ==> -(-26+1) =  25\n",
+    "# Bitwise not operator is don't work on the decimal numbe"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "6719b121-0c98-4076-b5b3-a6d49bb1031b",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "24\n"
+     ]
+    }
+   ],
+   "source": [
+    "x = -25\n",
+    "print(~x)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "1ad25708-873b-47e7-9ea0-ddc14a8a6411",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "89\n"
+     ]
+    }
+   ],
+   "source": [
+    "X = -90\n",
+    "print(~X)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "f800723e-38a2-4b97-9df0-007c98d78f82",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "-1\n"
+     ]
+    }
+   ],
+   "source": [
+    "x = 0\n",
+    "print(~x)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "fe5f3d87-e9f6-4bfd-89a6-8165fc317d64",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "TypeError",
+     "evalue": "bad operand type for unary ~: 'float'",
+     "output_type": "error",
+     "traceback": [
+      "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+      "\u001b[31mTypeError\u001b[39m                                 Traceback (most recent call last)",
+      "\u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[10]\u001b[39m\u001b[32m, line 2\u001b[39m\n\u001b[32m      1\u001b[39m x = \u001b[32m5.6\u001b[39m\n\u001b[32m----> \u001b[39m\u001b[32m2\u001b[39m print(~x)\n",
+      "\u001b[31mTypeError\u001b[39m: bad operand type for unary ~: 'float'"
+     ]
+    }
+   ],
+   "source": [
+    "x = 5.6\n",
+    "print(~x)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "e6d8e6eb-965c-4356-90d3-639409f44b64",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "-2\n"
+     ]
+    }
+   ],
+   "source": [
+    "# In Bitwisw not oporator True = 1, false = 0;\n",
+    "x = 1\n",
+    "print(~x)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "9bf97a64-8a26-4a27-80db-aa923a7fd38f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "-2\n"
+     ]
+    },
+    {
+     "name": "stderr",
+     "output_type": "stream",
+     "text": [
+      "C:\\Users\\Hp\\AppData\\Local\\Temp\\ipykernel_20800\\443366528.py:2: DeprecationWarning: Bitwise inversion '~' on bool is deprecated and will be removed in Python 3.16. This returns the bitwise inversion of the underlying int object and is usually not what you expect from negating a bool. Use the 'not' operator for boolean negation or ~int(x) if you really want the bitwise inversion of the underlying int.\n",
+      "  print(~x)\n"
+     ]
+    }
+   ],
+   "source": [
+    "x = True\n",
+    "print(~x)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "439e148f-58c2-4a19-b812-c593dfbab0d8",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "-1\n"
+     ]
+    }
+   ],
+   "source": [
+    "x = 0\n",
+    "print(~x)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c6fda667-c240-4ff0-8657-ea9af270716d",
+   "metadata": {},
+   "source": [
+    "# identity Operator (is , is not)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "6b2e9cf8-728f-4a30-ae89-0855d0544113",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "True\n"
+     ]
+    }
+   ],
+   "source": [
+    "# this operator identifies if two variables are same  object or not\n",
+    "a = 10\n",
+    "b = 10\n",
+    "print(a is b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 19,
+   "id": "bf53f04f-ab3c-4458-98e5-09b89f04452c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "False\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 10\n",
+    "b = 10\n",
+    "print(a is not b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 20,
+   "id": "2b261b7c-0fe9-41cd-8178-a52d62326624",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "False\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = 10\n",
+    "b = 20\n",
+    "print(a is b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 21,
+   "id": "64e4c457-7145-4955-bc13-1ab7cc791cb4",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "False\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = [1,2,3]\n",
+    "b = 10\n",
+    "print(a is b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 22,
+   "id": "03a1ee76-012e-44ea-9347-c4c2b7990f50",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "True\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = [1,2,3]\n",
+    "b = 10\n",
+    "print(a is not b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 30,
+   "id": "0dddc0fd-1c96-41ef-a7a5-3bcb9cc86e82",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "True\n",
+      "False\n",
+      "True\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = [1,2,3] # the values are same but  values are stoerd in two different locations ex: tween babies\n",
+    "b = [1,2,3] \n",
+    "c = a \n",
+    "print(a is c) \n",
+    "print(b is c)\n",
+    "print(a == b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "154e00e3-d167-4f17-b2fa-2105120af24a",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Identity operators don't check for equality.\n",
+    "# Identity operators is checking for if two variables pointing to same object(same location in memory) or not"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8efc5229-b6b5-4ee0-a9f7-e49aaf04911e",
+   "metadata": {},
+   "source": [
+    "# Membership Operator (in , npt in)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 34,
+   "id": "5669ced1-2143-47ce-bff3-8b3cff387d0e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "True\n",
+      "False\n",
+      "False\n",
+      "False\n"
+     ]
+    }
+   ],
+   "source": [
+    "# Membership Operator is used to check if a value belong to a list of values or not\n",
+    "Fruits = ['apple','banana','grape','orange']\n",
+    "print('banana' in Fruits)\n",
+    "print('mango' in Fruits)\n",
+    "print('banana' not in Fruits)\n",
+    "print('sape' in Fruits) "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "38380ff2-1191-4ae5-9e24-65c27857572f",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# precedance is deciding which operator will execute first and which operator lator.\n",
+    "# 1. peranthesys () : Left to Right\n",
+    "# 2. power (**) : unary operator(+ , - , ~ ) : Right to left\n",
+    "# 3. *, / , // , % : here we will prefer the Associativity which is left to right"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.6"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
